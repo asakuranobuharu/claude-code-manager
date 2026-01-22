@@ -1,0 +1,17 @@
+{
+  "extraKnownMarketplaces": {
+    "sumzap-claude-code-plugins": {
+      "source": {
+        "source": "git",
+        "url": "git@github.com:sumzap/claude-code-plugins.git"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "zap@sumzap-claude-code-plugins": true,
+    "common@sumzap-claude-code-plugins": true,
+    "react@sumzap-claude-code-plugins": true,
+    "frontend@sumzap-claude-code-plugins": true,
+    "design@sumzap-claude-code-plugins": true
+  }
+}
